@@ -22,7 +22,7 @@ export interface Resource {
   featured?: boolean
 }
 
-export const sourceReviewedAt = "2026-10-17"
+export const sourceReviewedAt = "2026-12-22"
 
 export const categories: Category[] = [
   { id: "hosting", icon: "cloud-computing", name: { en: "Hosting & deploy", es: "Hosting y deploy" } },
@@ -131,6 +131,7 @@ const pricingUrls: Record<string, string> = {
   "IPinfo": "https://ipinfo.io/pricing",
   "IPQuery": "https://ipquery.io/",
   "DummyJSON": "https://dummyjson.com/docs",
+  "XXF Tools": "https://xxf.app/about/",
   "JSONPlaceholder": "https://jsonplaceholder.typicode.com/guide/",
   "Cloudflare Browser Run": "https://developers.cloudflare.com/browser-run/pricing/",
   "Firecrawl": "https://www.firecrawl.dev/pricing?utm_source=itsfree-dev&utm_medium=integration",
@@ -306,6 +307,7 @@ const resourceCatalog: Omit<Resource, "slug" | "pricingUrl" | "freeTier" | "acce
   { name: "IPinfo", url: "https://ipinfo.io", category: "api", tags: ["ip", "geolocation", "network"], description: { en: "IP address data for geolocation, networks, privacy and security use cases.", es: "Datos de IP para geolocalización, redes, privacidad y seguridad." } },
   { name: "IPQuery", url: "https://ipquery.io/", category: "api", featured: true, tags: ["ip", "geolocation", "risk"], description: { en: "Free IP intelligence API for location, ISP and risk data in JSON, XML or YAML—no API key required.", es: "API gratis de inteligencia IP con ubicación, ISP y riesgo en JSON, XML o YAML, sin API key." } },
   { name: "DummyJSON", url: "https://dummyjson.com", faviconFile: "dummyjson.com.webp", category: "api", tags: ["fake api", "rest", "testing"], description: { en: "A free fake REST API with products, users, carts and auth for frontend prototypes—no backend or API key required.", es: "API REST falsa gratis con productos, usuarios, carritos y auth para prototipos frontend, sin backend ni API key." } },
+  { name: "XXF Tools", url: "https://xxf.app/", faviconFile: "xxf.app.png", category: "api", tags: ["json", "typescript", "api testing", "uuid"], description: { en: "Compare JSON responses, generate TypeScript interfaces from sample data and create UUIDs for API tests in the browser.", es: "Compara respuestas JSON, genera interfaces de TypeScript a partir de datos de ejemplo y crea UUID para probar APIs en el navegador." } },
   { name: "JSONPlaceholder", url: "https://jsonplaceholder.typicode.com", category: "api", tags: ["fake api", "rest", "testing"], description: { en: "A dependable fake REST API for examples, tests and quick prototypes.", es: "Una API REST falsa y fiable para ejemplos, pruebas y prototipos." } },
   { name: "Open-Meteo", url: "https://open-meteo.com", category: "api", tags: ["weather", "forecast", "open data"], description: { en: "Global weather forecasts and historical data through a free JSON API with no API key.", es: "Pronósticos globales e históricos del tiempo mediante una API JSON gratis sin API key." } },
   { name: "OpenGraph.to", url: "https://www.opengraph.to", faviconFile: "opengraph.to.svg", category: "api", tags: ["open graph", "seo", "social"], description: { en: "Scrape Open Graph, Twitter Card and SEO tags for any public URL: title, description, image, score, issues and suggested meta tags as JSON.", es: "Extrae tags Open Graph, Twitter Card y SEO de cualquier URL pública: título, descripción, imagen, puntuación, problemas y meta tags sugeridos en JSON." } },
